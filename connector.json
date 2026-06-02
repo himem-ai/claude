@@ -2,6 +2,9 @@
   "name": "HiMem",
   "type": "mcp",
   "url": "https://mcp.himem.ai",
+  "headers": {
+    "X-Himem-Key": "${HIMEM_KEY}"
+  },
   "description": "Persistent memory for Claude — load and save project context automatically across every session.",
   "icon": "https://api.himem.ai/icon-192.png",
   "docs": "https://himem.ai/docs"
