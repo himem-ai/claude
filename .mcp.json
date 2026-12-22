@@ -2,7 +2,7 @@
   "mcpServers": {
     "himem": {
       "type": "http",
-      "url": "https://mcp.himem.ai",
+      "url": "https://mcp.himem.ai/mcp",
       "headers": {
         "X-Himem-Key": "${HIMEM_KEY}"
       }
