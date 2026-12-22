@@ -10,7 +10,8 @@ Persistent memory for Claude. Every session automatically loads your project con
 {
   "mcpServers": {
     "himem": {
-      "url": "https://mcp.himem.ai",
+      “type”: “http”,
+      "url": "https://mcp.himem.ai/mcp”,
       "headers": {
         "X-Himem-Key": "hm_live_..."
       }
@@ -20,13 +21,13 @@ Persistent memory for Claude. Every session automatically loads your project con
 
 3. Restart the app
 
-## Setup — Claude.ai (coming soon)
+## Setup — Claude.ai
 Native OAuth connection is in development.
 Use the browser extension in the meantime.
 
 ## How it works
 
-Claude connects to `mcp.himem.ai` and gets access to these tools:
+Claude connects to `mcp.himem.ai/mcp’ and gets access to these tools:
 
 - `load_context` — loads your project memory at session start
 - `save_context` — saves decisions and progress
