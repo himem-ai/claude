@@ -10,6 +10,7 @@ Persistent memory for Claude. Every session automatically loads your project con
 {
   "mcpServers": {
     "himem": {
+      "type": "http",
       "url": "https://mcp.himem.ai",
       "headers": {
         "X-Himem-Key": "hm_live_..."
@@ -19,6 +20,11 @@ Persistent memory for Claude. Every session automatically loads your project con
 }
 
 3. Restart the app
+
+`"type": "http"` is required: Claude Code skips a server that has a `url` but no `type`.
+
+This repo also includes a `.mcp.json` for Claude Code. To use it, set `HIMEM_KEY`
+to your API key before starting `claude` here, then approve the server when asked.
 
 ## Setup — Claude.ai (coming soon)
 Native OAuth connection is in development.
