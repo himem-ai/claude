@@ -26,7 +26,7 @@ Persistent memory for Claude. Every session automatically loads your project con
 This repo also includes a `.mcp.json` for Claude Code. To use it, set `HIMEM_KEY`
 to your API key before starting `claude` here, then approve the server when asked.
 
-## Setup — Claude.ai (coming soon)
+## Setup — Claude.ai
 Native OAuth connection is in development.
 Use the browser extension in the meantime.
 
