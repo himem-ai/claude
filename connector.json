@@ -5,7 +5,7 @@
   "headers": {
     "X-Himem-Key": "${HIMEM_KEY}"
   },
-  "description": "Persistent memory for Claude — load and save project context automatically across every session.",
-  "icon": "https://api.himem.ai/icon-192.png",
+  "description": "HiMem memory server for Claude. Your AI saves and loads project memory when it uses a HiMem tool.",
+  "icon": "https://himem.ai/icon.svg",
   "docs": "https://himem.ai/docs"
 }
